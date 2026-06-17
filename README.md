@@ -17,7 +17,7 @@
 ---
 
 ### Intallation
-- Just copy the files and run the USML_Case_Study.ipynb file.
+- Just copy the files and run the Project_CV_Fashion-MNIST.ipynb file.
 - You can also clone the project.
 - To ensure the exact same results run the code in jupyter notebook line by line.
 ---
