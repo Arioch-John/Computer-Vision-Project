@@ -22,9 +22,5 @@
 - To ensure the exact same results run the code in jupyter notebook line by line.
 ---
 - **Note:** Do not forget to download the dataset using python code as this dataset does not come bundled with the standard TensorFlow package. 
-<<<<<<< HEAD
 - More details on thhe Project can be found in the Project Report file.
 - An Overview about the dataset can be seen on the link:  https://arxiv.org/pdf/1708.07747 
-=======
-- An Overview about the dataset can be seen on the link:  https://arxiv.org/pdf/1708.07747 
->>>>>>> 961b9b518a91b828920940327a388b1db58e5d07
